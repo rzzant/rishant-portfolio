@@ -1,18 +1,21 @@
-import Sidebar from "./components/Sidebar";
 import Hero from "./components/Hero";
-import Projects from "./components/Projects";
+import FeaturedWork from "./components/FeaturedWork";
+import ProjectArchive from "./components/ProjectArchive";
+import About from "./components/About";
+import Experience from "./components/Experience";
+import Skills from "./components/Skills";
+import Contact from "./components/Contact";
 
 export default function Home() {
   return (
-    <main className="bg-black text-white min-h-screen">
-      
-      <Sidebar />
-
-      <div className="ml-32">
-        <Hero />
-        <Projects />
-      </div>
-
+    <main>
+      <Hero />
+      <FeaturedWork />
+      <ProjectArchive />
+      <About />
+      <Experience />
+      <Skills />
+      <Contact />
     </main>
   );
 }
